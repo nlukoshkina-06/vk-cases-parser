@@ -71,3 +71,17 @@ python src/parse_cases.py
 После запуска появится файл:
 results.json
 В нём будут собраны данные всех найденных кейсов.
+
+Пример результата (фрагмент)
+[
+  {
+    "title": "Как продвигать недвижимость в регионе и привлекать потенциальных клиентов",
+    "link": "https://ads.vk.com/ru/cases/kak-prodvigat-nedvizhimost-v-regione-kejs-karandash-development",
+    "date": "2025-11-13"
+  },
+  {
+    "title": "Как продавать автомобили в регионе с помощью лид-форм",
+    "link": "https://ads.vk.com/ru/cases/kak-prodavat-avtomobili-s-pomoshchyu-lid-form-kejs-internet-active",
+    "date": "2025-11-07"
+  }
+]
